@@ -1,6 +1,6 @@
 # Hey, I'm Gus Sanchez
 
-**AI-Powered Sales Tools & Enterprise App Builder** | Spectrum Enterprise | Founder @ [Technology Alliance Group](https://github.com/Technology-Alliance-Group)
+**AI-Powered Sales Tools & Enterprise App Builder** | Automation Solutions | Founder @ [Technology Alliance Group](https://github.com/Technology-Alliance-Group)
 
 ---
 
